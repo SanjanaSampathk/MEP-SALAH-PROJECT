@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glitter Without Litter - An Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F5F5F5;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="text-[#2E2E2E]">
+    <header class="bg-[#00A6FB] text-white p-8 text-center">
+        <h1 class="text-4xl md:text-6xl font-black mb-2">Glitter Without Litter</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto">A campaign for sustainable waste management, turning research into community action for a cleaner future.</p>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-12">
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold mb-2">Waste in Our Homes</h2>
+                <p class="mb-4">A significant portion of household trash comes from a single source: the kitchen. Understanding this is the first step toward making a real impact on the waste we produce.</p>
+                <div class="chart-container">
+                    <canvas id="householdWasteChart"></canvas>
+                </div>
+            </div>
+            <div class="text-center p-6">
+                <h3 class="text-3xl font-bold text-[#DC0073] mb-2">The Global Waste Problem</h3>
+                <p class="text-lg mb-6">Improper waste disposal has serious consequences for our planet, contributing significantly to climate change and pollution. The scale of the problem is immense, but so is our opportunity to make a change.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                     <div class="bg-white rounded-lg shadow-md p-6">
+                        <div class="text-6xl font-black text-[#FFBC42]">~5%</div>
+                        <p class="font-semibold mt-2">of global greenhouse gas emissions come from waste decomposition.</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <div class="chart-container" style="height: 150px; max-height: 150px;">
+                            <canvas id="methaneImpactChart"></canvas>
+                        </div>
+                        <p class="font-semibold mt-2">Methane from landfills is 25x more potent than CO₂.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-md p-6 mb-12">
+            <h2 class="text-3xl font-bold text-center mb-6">Solutions Start at Home: The Power of Composting</h2>
+            <p class="max-w-3xl mx-auto text-center mb-8">One of the most effective ways to reduce kitchen waste is through composting. This simple process transforms food scraps into a valuable resource, diverting waste from landfills and enriching our soil.</p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+                <div class="text-center p-4 bg-[#F5F5F5] rounded-lg">
+                    <div class="text-4xl mb-2">♻️</div>
+                    <h3 class="font-bold">1. Collect</h3>
+                    <p>Gather kitchen scraps like fruit peels & coffee grounds.</p>
+                </div>
+                <div class="text-4xl font-bold text-[#00A6FB] transform md:rotate-0 rotate-90">→</div>
+                 <div class="text-center p-4 bg-[#F5F5F5] rounded-lg">
+                    <div class="text-4xl mb-2">🔄</div>
+                    <h3 class="font-bold">2. Decompose</h3>
+                    <p>Let natural processes or worms break down the waste.</p>
+                </div>
+                <div class="text-4xl font-bold text-[#00A6FB] transform md:rotate-0 rotate-90">→</div>
+                 <div class="text-center p-4 bg-[#F5F5F5] rounded-lg">
+                    <div class="text-4xl mb-2">🌱</div>
+                    <h3 class="font-bold">3. Enrich</h3>
+                    <p>Use the nutrient-rich compost to fertilize plants.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center mb-12">
+            <div class="text-left p-6">
+                <h2 class="text-3xl font-bold text-[#DC0073] mb-4">The Growing E-Waste Challenge</h2>
+                <p class="text-lg">Our digital world creates a modern problem: electronic waste. Discarded devices are the fastest-growing waste stream globally, posing a significant environmental threat due to hazardous materials.</p>
+            </div>
+             <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="font-bold text-center mb-2">Projected Global E-Waste Generation</h3>
+                <div class="chart-container">
+                    <canvas id="eWasteChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#2E2E2E] text-white rounded-lg shadow-md p-8 mb-12">
+            <h2 class="text-4xl font-black text-center mb-2">Dubai's Green Vision</h2>
+            <p class="max-w-3xl mx-auto text-center text-lg mb-8">Dubai is tackling waste head-on with an ambitious strategy, investing in world-class infrastructure to create a sustainable, circular economy.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-2">Diversion Goal</h3>
+                     <div class="chart-container mx-auto" style="height: 150px; max-height: 150px;">
+                        <canvas id="dubaiGoalChart"></canvas>
+                    </div>
+                    <p class="font-semibold text-lg mt-2">Divert 85% of waste from landfills by 2041.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-2">Waste-to-Energy</h3>
+                    <div class="text-6xl font-black text-[#FFBC42]">1.9M</div>
+                    <p class="font-semibold text-lg mt-2">Tons of waste processed annually to generate power.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-2">Clean Power Output</h3>
+                     <div class="text-5xl my-4">🏠</div>
+                    <p class="font-semibold text-lg">Enough electricity for 135,000 homes.</p>
+                </div>
+            </div>
+        </section>
+        
+
+    </main>
+
+    <footer class="bg-[#00A6FB] text-white mt-12 p-8 text-center">
+        <h2 class="text-3xl font-bold mb-4">Be Part of the Solution</h2>
+        <p class="max-w-2xl mx-auto mb-6">Every small action contributes to a cleaner world. Start today!</p>
+        <div class="flex justify-center space-x-4">
+            <span class="bg-white text-[#00A6FB] font-bold py-2 px-4 rounded-full">Reduce</span>
+            <span class="bg-white text-[#00A6FB] font-bold py-2 px-4 rounded-full">Reuse</span>
+            <span class="bg-white text-[#00A6FB] font-bold py-2 px-4 rounded-full">Recycle</span>
+        </div>
+    </footer>
+
+    <script>
+        const tooltipTitleCallback = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                              return label.join(' ');
+                            } else {
+                              return label;
+                            }
+                        }
+                    }
+                }
+            }
+        };
+
+        const wrapLabel = (label) => {
+            const maxLen = 16;
+            if (label.length <= maxLen) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).length > maxLen && currentLine.length > 0) {
+                    lines.push(currentLine);
+                    currentLine = word;
+                } else {
+                    currentLine = currentLine ? currentLine + ' ' + word : word;
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        };
+
+        const colors = {
+            blue: '#00A6FB',
+            magenta: '#DC0073',
+            yellow: '#FFBC42',
+            darkGray: '#2E2E2E',
+            lightGray: '#F5F5F5'
+        };
+
+        new Chart(document.getElementById('householdWasteChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Food & Kitchen Waste', 'Other Household Waste'],
+                datasets: [{
+                    data: [30, 70],
+                    backgroundColor: [colors.magenta, colors.lightGray],
+                    borderColor: '#fff',
+                    borderWidth: 4,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    tooltip: tooltipTitleCallback.plugins.tooltip
+                },
+                cutout: '70%'
+            }
+        });
+
+        new Chart(document.getElementById('methaneImpactChart'), {
+            type: 'bar',
+            data: {
+                labels: ['CO₂ Impact', 'Methane Impact'],
+                datasets: [{
+                    label: 'Global Warming Potential (x)',
+                    data: [1, 25],
+                    backgroundColor: [colors.blue, colors.yellow],
+                    barThickness: 20,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                indexAxis: 'y',
+                scales: {
+                    x: { display: false },
+                    y: { display: false }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: tooltipTitleCallback.plugins.tooltip
+                }
+            }
+        });
+
+        new Chart(document.getElementById('eWasteChart'), {
+            type: 'line',
+            data: {
+                labels: ['2015', '2020', '2025 (est.)', '2030 (proj.)'],
+                datasets: [{
+                    label: 'Million Tonnes',
+                    data: [41.8, 53.6, 65.3, 74.7],
+                    borderColor: colors.magenta,
+                    backgroundColor: 'rgba(220, 0, 115, 0.1)',
+                    fill: true,
+                    tension: 0.3
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: tooltipTitleCallback.plugins.tooltip
+                },
+                scales: {
+                    y: {
+                        beginAtZero: false,
+                        title: {
+                            display: true,
+                            text: 'Million Tonnes'
+                        }
+                    }
+                }
+            }
+        });
+        
+        new Chart(document.getElementById('dubaiGoalChart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Waste Diverted', 'Remaining'],
+                datasets: [{
+                    data: [85, 15],
+                    backgroundColor: [colors.yellow, 'rgba(255, 255, 255, 0.2)'],
+                    borderWidth: 0,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: tooltipTitleCallback.plugins.tooltip
+                },
+                cutout: '70%',
+            }
+        });
+
+    </script>
+</body>
+</html>
